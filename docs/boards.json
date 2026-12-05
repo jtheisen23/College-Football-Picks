@@ -88,19 +88,19 @@
     "week": 13
   },
   "2026-week-14.html": {
-    "bets": 23,
+    "bets": 21,
     "filename": "2026-week-14.html",
-    "generated": "04 Dec 2026, 22:18 UTC",
+    "generated": "05 Dec 2026, 21:12 UTC",
     "season": 2026,
-    "staked": 53.86,
+    "staked": 50.89,
     "week": 14
   },
   "2026-week-15.html": {
     "bets": 2,
     "filename": "2026-week-15.html",
-    "generated": "04 Dec 2026, 22:18 UTC",
+    "generated": "05 Dec 2026, 21:12 UTC",
     "season": 2026,
-    "staked": 4.28,
+    "staked": 4.22,
     "week": 15
   }
 }
